@@ -1,16 +1,21 @@
 {
  "agente": "pesquisador",
- "resultado": "falhou",
- "quando": "2026-12-05T07:14-03:00",
- "resumo": "o Claude Code terminou com erro 1 (veja /Users/danielnakamura/BXAI-logs/2026-12-05-pesquisador.log)",
+ "resultado": "executando",
+ "resumo": "Em execução",
  "commit": "",
- "inicio": "2026-12-05T07:14-03:00",
- "duracao_min": 1,
+ "inicio": "2026-12-06T07:03-03:00",
+ "previsao": "2026-12-06T07:28-03:00",
  "duracoes": [
   8,
   44,
   12,
   18,
   45
- ]
+ ],
+ "anterior": {
+  "resultado": "falhou",
+  "quando": "2026-12-05T07:14-03:00",
+  "resumo": "o Claude Code terminou com erro 1 (veja /Users/danielnakamura/BXAI-logs/2026-12-05-pesquisador.log)",
+  "commit": ""
+ }
 }
